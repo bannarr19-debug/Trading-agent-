@@ -14,12 +14,12 @@
  "pos": null,
  "or_high": 60072.64,
  "or_low": 59775.35,
- "armed": true,
- "last_t": 1796005500000,
- "last_close": 60019.18,
- "block_noted": false,
+ "armed": false,
+ "last_t": 1796040600000,
+ "last_close": 59238.02,
+ "block_noted": true,
  "d_o": 59936.62,
- "d_h": 60377.16,
- "d_l": 59560.87,
- "d_v": 1083.1056098199997
+ "d_h": 60572.36,
+ "d_l": 58900.35,
+ "d_v": 3252.517761170001
 }
