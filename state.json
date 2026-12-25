@@ -8,18 +8,25 @@
  "consec_losses": 0,
  "pause_until": "2026-12-14",
  "day": "2026-12-25",
- "trades_today": 1,
+ "trades_today": 2,
  "day_closed": false,
  "day_pnl": 28.349024680097685,
- "pos": null,
+ "pos": {
+  "side": "LONG",
+  "entry": 49341.606347999994,
+  "sl": 49053.9,
+  "tp": 49917.01904399998,
+  "qty": 0.055005072058807315,
+  "t": 1798212000000
+ },
  "or_high": 49289.37,
  "or_low": 49053.9,
  "armed": false,
- "last_t": 1798209300000,
- "last_close": 49476.9,
+ "last_t": 1798229100000,
+ "last_close": 49433.38,
  "block_noted": false,
  "d_o": 49181.35,
  "d_h": 50681.33,
  "d_l": 49053.9,
- "d_v": 6969.396782690007
+ "d_v": 8145.954065360008
 }
